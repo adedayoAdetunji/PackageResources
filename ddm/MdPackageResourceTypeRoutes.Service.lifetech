@@ -1,0 +1,10 @@
+<?php
+namespace Lt\Modules\MdPackageResourceType\Services;
+
+use Lt\Modules\MdPackageResourceType\Models\MdPackageResourceTypeRoutes;
+        
+class MdPackageResourceTypeRoutes
+{
+
+}
+

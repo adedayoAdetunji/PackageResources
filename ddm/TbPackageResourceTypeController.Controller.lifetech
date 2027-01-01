@@ -1,0 +1,10 @@
+<?php
+namespace Lt\Modules\MdPackageResourceType\Controllers;
+
+use Lt\Modules\MdPackageResourceType\Services\TbPackageResourceTypeService;
+        
+class TbPackageResourceTypeController
+{
+
+}
+

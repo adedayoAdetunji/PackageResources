@@ -1,0 +1,5 @@
+[
+    {
+        "tableData": "CREATE TABLE IF NOT EXISTS `tb_package_resource_type` (\n  `lt_id` bigint(16) NOT NULL,\n  `resource_type` varchar(100) NOT NULL DEFAULT '',\n  `label` varchar(100) DEFAULT NULL,\n  `description` varchar(255) DEFAULT NULL,\n  `is_enabled` tinyint(1) NOT NULL DEFAULT 1,\n  `module` tinyint(1) NOT NULL DEFAULT 1,\n  `theme` tinyint(1) NOT NULL DEFAULT 1,\n  `plugin` tinyint(1) NOT NULL DEFAULT 1,\n  `created_at` datetime DEFAULT NULL,\n  `updated_at` datetime DEFAULT NULL,\n  PRIMARY KEY (`lt_id`)\n) ENGINE=InnoDB DEFAULT CHARSET=utf8 COLLATE=utf8_unicode_ci"
+    }
+]
